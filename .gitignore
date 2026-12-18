@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Generated frontend build
+client/build/
